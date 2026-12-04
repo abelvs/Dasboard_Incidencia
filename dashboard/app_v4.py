@@ -219,7 +219,7 @@ def actualizar_mapa_y_resumen(subtipo, start_date, end_date):
 
     # Asignar color especial para total=0 y alfa 0.6 para todos
     n_colors = 120
-    cmap = matplotlib.cm.get_cmap('seismic', n_colors-1)
+    cmap = matplotlib.colormaps['seismic'].resampled(n_colors - 1)
     paleta = [matplotlib.colors.rgb2hex(cmap(i)) for i in range(cmap.N)]
     colors = ['#08101d'] + paleta  # Primer color para total=0
 
